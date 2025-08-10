@@ -1,0 +1,75 @@
+body, html {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.crossfit-section {
+  background-image: url('michael-faix-RlLjsllCe14-unsplash.jpg'); /* Use same image file */
+  background-size: cover;
+  background-position: center;
+  min-height: 100vh;
+  padding: 40px 20px;
+}
+
+.logo {
+  width: 60px;
+  height: 60px;
+  filter: invert(100%);
+}
+
+.title {
+  font-size: 2.5rem;
+  font-weight: bold;
+  color: rgb(254, 255, 249);
+}
+
+.highlight {
+  color: #a02cff;
+}
+
+.benefits-list {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  max-width: 400px;
+  width: 100%;
+}
+
+.benefit {
+  background-color: rgba(160, 44, 255, 0.85);
+  padding: 12px 20px;
+  border-radius: 30px;
+  font-size: 1rem;
+  text-align: left;
+  transition: transform 0.2s ease;
+  cursor: pointer;
+}
+
+.benefit:hover {
+  transform: scale(1.05);
+}
+
+footer {
+  background-color: rgba(160, 44, 255, 0.85);
+  padding: 12px 20px;
+  border-radius: 30px;
+  font-size: 1.1rem;
+  font-weight: 600;
+  margin-top: 30px;
+  color: white;
+  font-family: 'Courier New', Courier, monospace;
+  transition: all 0.3s ease;
+  cursor: pointer;
+  display: inline-block;
+}
+
+footer:hover {
+  color: #fff;
+  background-color: #8806fa;
+  transform: scale(1.05);
+}
+
+
+
